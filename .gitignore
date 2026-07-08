@@ -1,0 +1,20 @@
+# Archivos Excel con datos reales (NUNCA subir)
+*.xlsm
+*.xlsx
+*.xls
+
+# Respaldos de VBA
+*.bak
+*.bak2
+
+# Temporales de Office
+~$*
+
+# Configuración local / credenciales
+settings_local.json
+config
+*.env
+
+# Sistema operativo
+Thumbs.db
+.DS_Store
